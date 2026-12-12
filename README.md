@@ -1,4 +1,7 @@
-# Checkpoint journal
+<picture>
+  <source media="(max-width: 650px)" srcset="Docs~/cover-mobile.svg">
+  <img src="Docs~/cover.svg" width="100%" alt="Checkpoint journal">
+</picture>
 
 Two-slot local saves with version checks, SHA-256 integrity checks and recovery from interrupted writes.
 
