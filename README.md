@@ -5,13 +5,13 @@
 
 Two-slot local saves with version checks, SHA-256 integrity checks and recovery from interrupted writes.
 
-[![Core checks](https://github.com/megaaivantrack-commits/unity-save-system/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-save-system/actions/workflows/checks.yml)
+[![Core checks](https://github.com/avinir-nikolaev/unity-save-system/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-save-system/actions/workflows/checks.yml)
 
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
 
-`https://github.com/megaaivantrack-commits/unity-save-system.git#v1.0.0`
+`https://github.com/avinir-nikolaev/unity-save-system.git#v1.0.0`
 
 ```csharp
 using Avinir.Journal;
@@ -40,4 +40,4 @@ Single writer, synchronous local filesystem, 4 MiB per payload. Use at checkpoin
 
 Run `dotnet run --project Checks~` with the .NET 10 SDK from a checkout. The [checks](Checks~/Program.cs) compile the same [source](Runtime/Journal.cs) as the Unity assembly. Unity skips folders ending in `~`.
 
-[More Unity projects](https://github.com/megaaivantrack-commits)
+[More Unity projects](https://github.com/avinir-nikolaev)
