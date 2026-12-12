@@ -7,6 +7,12 @@ Two-slot local saves with version checks, SHA-256 integrity checks and recovery 
 
 [![Core checks](https://github.com/avinir-nikolaev/unity-save-system/actions/workflows/checks.yml/badge.svg)](https://github.com/avinir-nikolaev/unity-save-system/actions/workflows/checks.yml)
 
+### Recover a checkpoint
+
+![A failed checksum sends the reader back to the last valid save.](Docs~/motion.svg)
+
+A failed checksum sends the reader back to the last valid save.
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
