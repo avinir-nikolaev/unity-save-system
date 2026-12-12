@@ -2,6 +2,8 @@
 
 Two-slot local saves with version checks, SHA-256 integrity checks and recovery from interrupted writes.
 
+[![Core checks](https://github.com/megaaivantrack-commits/unity-save-system/actions/workflows/checks.yml/badge.svg)](https://github.com/megaaivantrack-commits/unity-save-system/actions/workflows/checks.yml)
+
 ### Try it
 
 Add the following Git URL in Unity 6 → Window → Package Manager → Install package from git URL.
