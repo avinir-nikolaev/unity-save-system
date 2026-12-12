@@ -1,0 +1,10 @@
+{
+  "name": "com.avinir.save-system",
+  "version": "1.0.0",
+  "displayName": "Checkpoint journal",
+  "description": "Two-slot local saves with version checks, SHA-256 integrity checks and recovery from interrupted writes.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Avinir Nikolaev"
+  }
+}
